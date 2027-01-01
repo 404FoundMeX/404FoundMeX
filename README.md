@@ -1,53 +1,30 @@
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/hello-dark-phone.svg">
-  <source media="(max-width: 600px)" srcset="art/hello-light-phone.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="art/hello-dark.svg">
-  <img src="art/hello-light.svg" width="100%" alt="Hi, I'm David. I automate the boring half of running a small business. 9,351 things on GitHub in 2026. Paperwork should do itself.">
-</picture>
+<img src="art/hello.webp" width="100%" alt="Hi, I'm David. I give people who work for themselves their time back. One person. A whole office.">
 
-### I'm building [Stenwin](https://stenwin.com), because paperwork is where good work goes to die.
+### One person. A whole office.
 
-You can be a brilliant baker, electrician or dog groomer and still spend Sunday night writing invoices. I think that's ridiculous. So I'm making the thing that does it for you: customers, quotes, invoices, website, shop.
+Work that used to take a front desk, a bookkeeper, a web designer and someone on the phone should fit next to one person who loves their craft. I'm building that. It's called **[Stenwin](https://stenwin.com)**.
 
-No investors, no office. Just me, in a small town in Germany, with a laptop that's always out of space.
+Design, product and engineering: me, with Claude as my co-pilot.
 
-### How I work
+<img src="art/work.webp" width="100%" alt="I design. I build. I automate. So the office runs itself. 9,351 contributions in 2026, and just getting started.">
 
-I build with Claude, and I'm open about it. But nobody running a bakery cares how the code was written. They care that the invoice is right.
+### What I believe
 
-So most of my time goes into the boring questions. What if a customer cancels? What if a payment arrives twice? What if someone presses the wrong button on a busy Saturday? Every release has to pass its tests before it goes out, and if a screen feels wrong, it gets built again.
+- Your time belongs to your craft, your family and your life.
+- A small business deserves software as good as a big one's.
+- Good software feels obvious the first time you touch it.
+- It does the work. You stay in charge.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="art/year-dark.svg">
   <img src="art/year-light.svg" width="100%" alt="My last year on GitHub, drawn as a small 3D city">
 </picture>
 
-<details>
-<summary><b>Things I'll argue about</b></summary>
-<br>
+<img src="art/life.webp" width="100%" alt="Less office. More life. That's why I build.">
 
-- If it needs a manual, it isn't finished.
-- A button should make you want to press it.
-- Software can prepare everything. A person still says yes.
-- Your data is yours. You can pack up and leave whenever you want.
-
-</details>
-
-<details>
-<summary><b>Can I use Stenwin already?</b></summary>
-<br>
-
-Not yet. I'd rather make you wait than lose your invoices.
-
-</details>
-
-<details>
-<summary><b>What it's made with</b></summary>
-<br>
-
-<img src="https://skillicons.dev/icons?i=ts,nuxt,react,flutter,python,postgres,docker,cloudflare" alt="TypeScript, Nuxt, React, Flutter, Python, PostgreSQL, Docker, Cloudflare">
-
-</details>
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,nuxt,react,flutter,python,postgres,docker,cloudflare,blender" alt="TypeScript, Nuxt, React, Flutter, Python, PostgreSQL, Docker, Cloudflare, Blender">
+</p>
 
 ### Leave a petal 🌸
 
@@ -64,4 +41,4 @@ Click the garden, press the green button, and a petal with your name lands here.
 
 <p align="center"><a href="https://stenwin.com">stenwin.com</a> · <a href="https://linkedin.com/in/404FoundMe">LinkedIn</a></p>
 
-<sub>The 3D year is drawn by <a href="https://github.com/yoshi389111/github-profile-3d-contrib">github-profile-3d-contrib</a>, the icons come from <a href="https://github.com/tandpfun/skill-icons">skill-icons</a>, the letters are Shippori Mincho and Zen Kaku Gothic New. The petals are mine.</sub>
+<sub>The 3D year is drawn by <a href="https://github.com/yoshi389111/github-profile-3d-contrib">github-profile-3d-contrib</a>, the icons come from <a href="https://github.com/tandpfun/skill-icons">skill-icons</a>, the letters are Shippori Mincho, Yuji Boku and Zen Kaku Gothic New. The films are made in Blender, every frame of them.</sub>
