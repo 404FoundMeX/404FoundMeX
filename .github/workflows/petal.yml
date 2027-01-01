@@ -1,0 +1,32 @@
+# A visitor opens the issue "petal", their petal lands in the garden, the issue closes itself.
+# Nothing the visitor types is used, only their login.
+name: Petal
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: garden
+jobs:
+  drop:
+    if: github.event.issue.title == 'petal' && github.event.issue.user.type == 'User'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      VISITOR: ${{ github.event.issue.user.login }}
+      NUMBER: ${{ github.event.issue.number }}
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+      - run: |
+          python3 garden/draw.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add garden
+          git diff --cached --quiet || { git commit -m "A petal from $VISITOR"; git pull --rebase; git push; }
+          gh issue close "$NUMBER" --comment "Your petal landed. 🌸 Give GitHub a few minutes, then look for your name on [my profile](https://github.com/$GITHUB_REPOSITORY_OWNER). Thanks for stopping by!"

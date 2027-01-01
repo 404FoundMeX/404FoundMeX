@@ -1,41 +1,67 @@
-<h1 align="center">Hi, I'm David 👋</h1>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/hello-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="art/hello-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/hello-dark.svg">
+  <img src="art/hello-light.svg" width="100%" alt="Hi, I'm David. I automate the boring half of running a small business. 9,351 things on GitHub in 2026. Paperwork should do itself.">
+</picture>
 
-<p align="center">
-  <strong>I'm building Stenwin, business software for small companies.</strong>
-</p>
+### I'm building [Stenwin](https://stenwin.com), because paperwork is where good work goes to die.
 
-<p align="center">
-  <a href="https://stenwin.com">stenwin.com</a> · <a href="https://linkedin.com/in/404FoundMe">LinkedIn</a>
-</p>
+You can be a brilliant baker, electrician or dog groomer and still spend Sunday night writing invoices. I think that's ridiculous. So I'm making the thing that does it for you: customers, quotes, invoices, website, shop.
 
-## What I'm building
+No investors, no office. Just me, in a small town in Germany, with a laptop that's always out of space.
 
-### Stenwin
+### How I work
 
-*You do what you're good at. Stenwin does the paperwork.*
+I build with Claude, and I'm open about it. But nobody running a bakery cares how the code was written. They care that the invoice is right.
 
-Customers, quotes, invoices, website and shop in one place, for people who are great at their work and never wanted to run an office.
+So most of my time goes into the boring questions. What if a customer cancels? What if a payment arrives twice? What if someone presses the wrong button on a busy Saturday? Every release has to pass its tests before it goes out, and if a screen feels wrong, it gets built again.
 
-**What I'm working on now**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/year-dark.svg">
+  <img src="art/year-light.svg" width="100%" alt="My last year on GitHub, drawn as a small 3D city">
+</picture>
 
-- Native apps for Android and Linux, with iPhone and Windows to follow
-- Websites where customers can book, order and pay, not only read
-- AI that prepares the work, while a person decides
-- Security and backups, before the first customers come in
+<details>
+<summary><b>Things I'll argue about</b></summary>
+<br>
 
-> Stenwin isn't open for sign-up yet. The code is private for now.
+- If it needs a manual, it isn't finished.
+- A button should make you want to press it.
+- Software can prepare everything. A person still says yes.
+- Your data is yours. You can pack up and leave whenever you want.
 
-## Tools I work with
+</details>
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Nuxt-020420?style=flat-square&logo=nuxt&logoColor=00DC82" alt="Vue / Nuxt" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-</p>
+<details>
+<summary><b>Can I use Stenwin already?</b></summary>
+<br>
 
-I care about software that feels calm, works every day and doesn't need a manual.
+Not yet. I'd rather make you wait than lose your invoices.
+
+</details>
+
+<details>
+<summary><b>What it's made with</b></summary>
+<br>
+
+<img src="https://skillicons.dev/icons?i=ts,nuxt,react,flutter,python,postgres,docker,cloudflare" alt="TypeScript, Nuxt, React, Flutter, Python, PostgreSQL, Docker, Cloudflare">
+
+</details>
+
+### Leave a petal 🌸
+
+Click the garden, press the green button, and a petal with your name lands here.
+
+<a href="https://github.com/404FoundMeX/404FoundMeX/issues/new?title=petal&body=Just+press+the+green+button.+Your+petal+lands+by+itself." title="Drop a petal">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="garden/garden-dark-phone.svg">
+    <source media="(max-width: 600px)" srcset="garden/garden-light-phone.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="garden/garden-dark.svg">
+    <img src="garden/garden-light.svg" width="100%" alt="The garden: petals left by visitors">
+  </picture>
+</a>
+
+<p align="center"><a href="https://stenwin.com">stenwin.com</a> · <a href="https://linkedin.com/in/404FoundMe">LinkedIn</a></p>
+
+<sub>The 3D year is drawn by <a href="https://github.com/yoshi389111/github-profile-3d-contrib">github-profile-3d-contrib</a>, the icons come from <a href="https://github.com/tandpfun/skill-icons">skill-icons</a>, the letters are Shippori Mincho and Zen Kaku Gothic New. The petals are mine.</sub>
