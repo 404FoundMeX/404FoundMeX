@@ -20,6 +20,8 @@ Design, product and engineering: me, with Claude as my co-pilot.
   <img src="art/year-light.svg" width="100%" alt="My last year on GitHub, drawn as a small 3D city">
 </picture>
 
+<br>
+
 <img src="art/life.webp" width="100%" alt="Less office. More life. That's why I build.">
 
 <p>
